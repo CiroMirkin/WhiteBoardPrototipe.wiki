@@ -24,5 +24,6 @@ Tech Stack
 * Payment gateway
 * https://github.com/pqina/filepond
 * Sharp
+* indexedDB
 
  
