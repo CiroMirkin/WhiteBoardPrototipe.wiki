@@ -22,5 +22,7 @@ Tech Stack
 * Next.js
 * TypeScript
 * Payment gateway
+* https://github.com/pqina/filepond
+* Sharp
 
  
